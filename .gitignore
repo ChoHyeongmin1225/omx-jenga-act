@@ -1,0 +1,9 @@
+# raw episodes (~3 GB) and model weights (see GitHub release)
+data/
+models/
+release/
+# presentation package (local)
+ppt_package/
+*.zip
+__pycache__/
+*.pyc

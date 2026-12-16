@@ -1,0 +1,6 @@
+trials,direction,offset_mm,note
+1-5,inward,5,계획 3mm 대신 5mm로 진행
+6-8,inward,10,3회 후 중단: 사용자 판단 "성공 가능성 없음"
+-,inward,3,미측정. 사용자 예상: 0mm와 차이 없어 100% (측정 아님)
+9-13,toward_A,5,
+14-16,toward_A,10,3회만 진행. 관찰(사용자): A가 B 위에 올라가긴 하나 B 끝쪽에 걸쳐 바로 떨어짐
