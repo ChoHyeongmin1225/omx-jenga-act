@@ -4,6 +4,10 @@
 
 Final project for an *Intelligent Robot Control* course, December 2026.
 
+<p align="center"><img src="docs/act_demo_top.gif" width="480" alt="ACT policy picking block A and stacking it on block B (2x speed)"></p>
+<p align="center"><i>ACT policy running on the robot (2× speed). Full-speed videos from three angles:
+<a href="docs/videos/act_demo_top.mp4">top</a> · <a href="docs/videos/act_demo_front.mp4">front</a> · <a href="docs/videos/act_demo_side.mp4">side</a></i></p>
+
 | Experiment | Block positions | Where the position comes from | Success |
 |---|---|---|---|
 | 1. Teach-and-replay | fixed (taped marks) | none (replays taught poses) | **21 / 21** (95% CI 83.9–100%) |
